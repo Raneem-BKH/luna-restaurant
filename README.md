@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Luna Restaurant - Web Data Analysis Project
 
 A complete fictional restaurant website for a Web Traffic Analysis and Optimization Dashboard project.
@@ -44,3 +45,6 @@ Replace `G-XXXXXXXXXX` in `templates/base.html` with your real Google Analytics 
 
 ## Deployment Options
 You can deploy this project on Render, Railway, Replit, or PythonAnywhere.
+=======
+# luna-restaurant
+>>>>>>> 3ed981768ddcedc90c6d95b3acb5f51ff367b9ec
