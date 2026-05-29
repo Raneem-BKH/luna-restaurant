@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-title">
+    <div class="container">
+        <h1>Book a Table</h1>
+        <p>Complete the form below. Client-side validation is included.</p>
+    </div>
+</section>
+<section class="container section form-layout">
+    <form class="form-card" method="POST" id="reservationForm">
+        <label>Full Name* <input type="text" name="full_name" required value="{{ form.full_name }}"></label>
+        <label>Email* <input type="email" name="email" required value="{{ form.email }}"></label>
+        <label>Phone* <input type="tel" name="phone" required minlength="8" value="{{ form.phone }}"></label>
+        <label>Number of Guests* <input type="number" name="guests" min="1" max="20" required value="{{ form.guests }}"></label>
+        <label>Date* <input type="date" name="reservation_date" required value="{{ form.reservation_date }}"></label>
+        <label>Time* <input type="time" name="reservation_time" required value="{{ form.reservation_time }}"></label>
+        <label class="full">Special Request <textarea name="message" rows="4">{{ form.message }}</textarea></label>
+        <button class="btn primary" type="submit">Submit Reservation</button>
+    </form>
+</section>
+{% endblock %}

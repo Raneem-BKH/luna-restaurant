@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+    <div class="container hero-content">
+        <div>
+            <p class="eyebrow">Fresh • Cozy • Modern</p>
+            <h1>Enjoy a beautiful dining experience at Luna Restaurant.</h1>
+            <p class="lead">Reserve your table, explore our menu, and share your feedback through a simple dynamic website.</p>
+            <div class="hero-actions">
+                <a class="btn primary" href="{{ url_for('reservation') }}">Book a Table</a>
+                <a class="btn secondary" href="{{ url_for('menu') }}">View Menu</a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <h3>Today’s Special</h3>
+            <p>Truffle pasta with fresh herbs and parmesan.</p>
+            <strong>49 SAR</strong>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <h2>Why customers choose us</h2>
+    <div class="cards">
+        <article class="card"><h3>Fresh Food</h3><p>High-quality ingredients and daily specials.</p></article>
+        <article class="card"><h3>Online Booking</h3><p>Customers can reserve tables using a validated form.</p></article>
+        <article class="card"><h3>Feedback Tracking</h3><p>Feedback is stored in a database for analysis.</p></article>
+    </div>
+</section>
+{% endblock %}

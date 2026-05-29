@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-title">
+    <div class="container">
+        <h1>Our Menu</h1>
+        <p>Explore our best-selling dishes and drinks.</p>
+    </div>
+</section>
+<section class="container section">
+    <div class="menu-grid">
+        {% for dish in dishes %}
+        <article class="menu-item">
+            <div>
+                <span class="badge">{{ dish.category }}</span>
+                <h3>{{ dish.name }}</h3>
+                <p>{{ dish.desc }}</p>
+            </div>
+            <strong>{{ dish.price }} SAR</strong>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

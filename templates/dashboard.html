@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-title">
+    <div class="container">
+        <h1>Optimization Dashboard</h1>
+        <p>Simple internal dashboard using stored form data.</p>
+    </div>
+</section>
+<section class="container section">
+    <div class="stats">
+        <div class="stat"><span>{{ total_reservations }}</span><p>Total Reservations</p></div>
+        <div class="stat"><span>{{ total_feedback }}</span><p>Feedback Forms</p></div>
+        <div class="stat"><span>{{ avg_rating }}</span><p>Average Rating</p></div>
+    </div>
+
+    <h2>Recent Reservations</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Name</th><th>Email</th><th>Guests</th><th>Date</th><th>Time</th></tr></thead>
+            <tbody>
+            {% for r in recent_reservations %}
+            <tr><td>{{ r.full_name }}</td><td>{{ r.email }}</td><td>{{ r.guests }}</td><td>{{ r.reservation_date }}</td><td>{{ r.reservation_time }}</td></tr>
+            {% else %}
+            <tr><td colspan="5">No reservations yet.</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Recent Feedback</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Name</th><th>Rating</th><th>Comments</th><th>Date</th></tr></thead>
+            <tbody>
+            {% for f in recent_feedback %}
+            <tr><td>{{ f.full_name }}</td><td>{{ f.rating }}</td><td>{{ f.comments }}</td><td>{{ f.created_at }}</td></tr>
+            {% else %}
+            <tr><td colspan="4">No feedback yet.</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}

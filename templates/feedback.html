@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-title">
+    <div class="container">
+        <h1>Customer Feedback</h1>
+        <p>Tell us about your experience.</p>
+    </div>
+</section>
+<section class="container section form-layout">
+    <form class="form-card" method="POST" id="feedbackForm">
+        <label>Full Name* <input type="text" name="full_name" required></label>
+        <label>Email* <input type="email" name="email" required></label>
+        <label>Rating* 
+            <select name="rating" required>
+                <option value="">Choose rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Fair</option>
+                <option value="1">1 - Poor</option>
+            </select>
+        </label>
+        <label class="full">Comments* <textarea name="comments" rows="5" required></textarea></label>
+        <button class="btn primary" type="submit">Send Feedback</button>
+    </form>
+</section>
+{% endblock %}
